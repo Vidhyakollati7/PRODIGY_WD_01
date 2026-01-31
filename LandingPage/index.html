@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Discover Andhra Pradesh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAV -->
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Primary">
+      <div class="logo" aria-hidden="false">AP Tourism</div>
+
+      <button class="hamburger" id="hamburger" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks" role="menubar">
+        <li role="none"><a role="menuitem" href="#hero">Home</a></li>
+        <li role="none"><a role="menuitem" href="#highlights">Highlights</a></li>
+        <li role="none"><a role="menuitem" href="#destinations">Destinations</a></li>
+        <li role="none"><a role="menuitem" href="#moments">Special Moments</a></li>
+        <li role="none"><a role="menuitem" href="#testimonials">Stories</a></li>
+        <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <h1 id="hero-title">🌏 Discover Andhra Pradesh</h1>
+        <p>From serene valleys to sacred temples — explore nature, culture and heritage.</p>
+        <div class="hero-actions">
+          <button class="btn" id="exploreBtn" aria-controls="destinations">Explore Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="section" id="highlights" aria-labelledby="highlights-title">
+      <h2 id="highlights-title">Highlights</h2>
+      <div class="grid" role="list">
+        <article class="card" role="listitem" tabindex="0" aria-label="Adventure">
+          <img src="https://d26dp53kz39178.cloudfront.net/media/uploads/Travel_Guide_Images/trekking_in_Andhra_Pradesh_result.webp" alt="Trekking in Andhra Pradesh" loading="lazy">
+          <div class="card-title">Adventure</div>
+        </article>
+
+        <article class="card" role="listitem" tabindex="0" aria-label="Spirituality">
+          <img src="https://thecountryroads.co.in/tour_images/86_ap.jpg" alt="Temple in Andhra Pradesh" loading="lazy">
+          <div class="card-title">Spirituality</div>
+        </article>
+
+        <article class="card" role="listitem" tabindex="0" aria-label="Heritage">
+          <img src="https://www.tourmyindia.com/states/andhrapradesh/images/heritage-tourism-andhra-pradesh.jpg" alt="Heritage site in Andhra Pradesh" loading="lazy">
+          <div class="card-title">Heritage</div>
+        </article>
+
+        <article class="card" role="listitem" tabindex="0" aria-label="Beaches">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Visakhapatnam_2010.jpg" alt="Visakhapatnam beach" loading="lazy">
+          <div class="card-title">Beaches</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section class="section" id="destinations" aria-labelledby="destinations-title">
+      <h2 id="destinations-title">Top Destinations</h2>
+      <div class="grid" role="list">
+        <!-- Araku Valley -->
+        <div class="card" role="listitem" tabindex="0"
+             onclick="openModal('Araku Valley','Borra Caves, Katiki Waterfalls','//vizagtourism.org.in/images/places-to-visit/header/araku-valley-vizag-tourism-entry-fee-timings-holidays-reviews-header.jpg')"
+             onkeydown="cardKeyHandler(event, this)">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Araku-valley.jpg" alt="Araku Valley" loading="lazy">
+          <div class="overlay" aria-hidden="true">
+            <h4 class="overlay-title">Araku Valley</h4>
+            <p class="overlay-excerpt">A lush hill station known for coffee plantations and the dramatic Borra Caves.</p>
+            <div class="overlay-actions">
+              <button class="overlay-readmore" aria-label="Read more about Araku Valley" onclick="openModal('Araku Valley','Araku Valley — expanded history','//vizagtourism.org.in/images/places-to-visit/header/araku-valley-vizag-tourism-entry-fee-timings-holidays-reviews-header.jpg'); event.stopPropagation();">Read more</button>
+            </div>
+          </div>
+          <div class="card-title">Araku Valley</div>
+        </div>
+
+        <!-- Visakhapatnam -->
+        <div class="card" role="listitem" tabindex="0"
+             onclick="openModal('Visakhapatnam','RK Beach, Kailasagiri','//dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/c3/86/31/kailashigiri18-largejpg.jpg?w=1200&h=1200&s=1')"
+             onkeydown="cardKeyHandler(event, this)">
+          <img src="https://sunrayvillageresort.com/blog/admin/assets/img/post/image_2024-10-04-10-56-55_66ffc9f780355.jpg" alt="Visakhapatnam" loading="lazy">
+          <div class="overlay" aria-hidden="true">
+            <h4 class="overlay-title">Visakhapatnam</h4>
+            <p class="overlay-excerpt">A coastal city where golden beaches meet rich maritime history and hilltop parks.</p>
+            <div class="overlay-actions">
+              <button class="overlay-readmore" aria-label="Read more about Visakhapatnam" onclick="openModal('Visakhapatnam','Visakhapatnam — expanded history','//dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/c3/86/31/kailashigiri18-largejpg.jpg?w=1200&h=1200&s=1'); event.stopPropagation();">Read more</button>
+            </div>
+          </div>
+          <div class="card-title">Visakhapatnam</div>
+        </div>
+
+        <!-- Tirupati -->
+        <div class="card" role="listitem" tabindex="0"
+             onclick="openModal('Tirupati','Tirumala Temple','//s7ap1.scene7.com/is/image/incredibleindia/2-sri-venkateswara-swamy-vaari-temple-2-attr-hero?qlt=82&ts=1742151008949')"
+             onkeydown="cardKeyHandler(event, this)">
+          <img src="https://dynamic.tourtravelworld.com/blog_images/13-famous-places-to-visit-tirupati-in-your-next-trip-20170517042201.jpg" alt="Tirupati" loading="lazy">
+          <div class="overlay" aria-hidden="true">
+            <h4 class="overlay-title">Tirupati</h4>
+            <p class="overlay-excerpt">Home to the ancient Tirumala Venkateswara Temple, a major pilgrimage center.</p>
+            <div class="overlay-actions">
+              <button class="overlay-readmore" aria-label="Read more about Tirupati" onclick="openModal('Tirupati','Tirupati — expanded history','//s7ap1.scene7.com/is/image/incredibleindia/2-sri-venkateswara-swamy-vaari-temple-2-attr-hero?qlt=82&ts=1742151008949'); event.stopPropagation();">Read more</button>
+            </div>
+          </div>
+          <div class="card-title">Tirupati</div>
+        </div>
+
+        <!-- Gandikota -->
+        <div class="card" role="listitem" tabindex="0"
+             onclick="openModal('Gandikota','Grand Canyon of India','//gandikotacamping.co.in/wp-content/uploads/2023/05/Southern-walls-of-Gandikota-fort-1024x683-1.jpg')"
+             onkeydown="cardKeyHandler(event, this)">
+          <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/4a/20/f2/grand-canyon-of-india.jpg?w=1200&h=1200&s=1" alt="Gandikota" loading="lazy">
+          <div class="overlay" aria-hidden="true">
+            <h4 class="overlay-title">Gandikota</h4>
+            <p class="overlay-excerpt">A dramatic gorge and medieval fort often called the Grand Canyon of India.</p>
+            <div class="overlay-actions">
+              <button class="overlay-readmore" aria-label="Read more about Gandikota" onclick="openModal('Gandikota','Gandikota — expanded history','//gandikotacamping.co.in/wp-content/uploads/2023/05/Southern-walls-of-Gandikota-fort-1024x683-1.jpg'); event.stopPropagation();">Read more</button>
+            </div>
+          </div>
+          <div class="card-title">Gandikota</div>
+        </div>
+
+        <!-- Srisailam -->
+        <div class="card" role="listitem" tabindex="0"
+             onclick="openModal('Srisailam','Mallikarjuna Swamy Temple','//www.indianmirror.com/temples/images/gundala-top-img.jpg')"
+             onkeydown="cardKeyHandler(event, this)">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/NSRS_Srisailam_Dam.jpg" alt="Srisailam" loading="lazy">
+          <div class="overlay" aria-hidden="true">
+            <h4 class="overlay-title">Srisailam</h4>
+            <p class="overlay-excerpt">A sacred hill town with deep mythological roots and forested hills.</p>
+            <div class="overlay-actions">
+              <button class="overlay-readmore" aria-label="Read more about Srisailam" onclick="openModal('Srisailam','Srisailam — expanded history','//www.indianmirror.com/temples/images/gundala-top-img.jpg'); event.stopPropagation();">Read more</button>
+            </div>
+          </div>
+          <div class="card-title">Srisailam</div>
+        </div>
+
+        <!-- Vijayawada -->
+        <div class="card" role="listitem" tabindex="0"
+             onclick="openModal('Vijayawada','Kanaka Durga Temple','//www.go2india.in/ap/images/vijayawada-kanaka-durga-temple.JPG')"
+             onkeydown="cardKeyHandler(event, this)">
+          <img src="https://s3.india.com/wp-content/uploads/2024/10/things-to-know-before-Vijayawada.jpg" alt="Vijayawada" loading="lazy">
+          <div class="overlay" aria-hidden="true">
+            <h4 class="overlay-title">Vijayawada</h4>
+            <p class="overlay-excerpt">A historic trading city on the Krishna River crowned by the Kanaka Durga Temple.</p>
+            <div class="overlay-actions">
+              <button class="overlay-readmore" aria-label="Read more about Vijayawada" onclick="openModal('Vijayawada','Vijayawada — expanded history','//www.go2india.in/ap/images/vijayawada-kanaka-durga-temple.JPG'); event.stopPropagation();">Read more</button>
+            </div>
+          </div>
+          <div class="card-title">Vijayawada</div>
+        </div>
+
+        <!-- Kurnool -->
+        <div class="card" role="listitem" tabindex="0"
+             onclick="openModal('Kurnool','Belum Caves','//i0.wp.com/eindiatourism.in/wp-content/uploads/2024/07/Belum_caves_12.jpg')"
+             onkeydown="cardKeyHandler(event, this)">
+          <img src="https://s7ap1.scene7.com/is/image/incredibleindia/oravakallu-rock-gardens-kurnool-andhra%20pradesh?qlt=82&ts=1726744004624" alt="Kurnool" loading="lazy">
+          <div class="overlay" aria-hidden="true">
+            <h4 class="overlay-title">Kurnool</h4>
+            <p class="overlay-excerpt">Known for ancient caves and striking rock gardens, with deep archaeological interest.</p>
+            <div class="overlay-actions">
+              <button class="overlay-readmore" aria-label="Read more about Kurnool" onclick="openModal('Kurnool','Kurnool — expanded history','//i0.wp.com/eindiatourism.in/wp-content/uploads/2024/07/Belum_caves_12.jpg'); event.stopPropagation();">Read more</button>
+            </div>
+          </div>
+          <div class="card-title">Kurnool</div>
+        </div>
+
+        <!-- Anantapur (Lepakshi) -->
+        <div class="card" role="listitem" tabindex="0"
+             onclick="openModal('Anantapur (Lepakshi)','Hanging Pillar Temple','https://img.atlasobscura.com/7h3F37uW4SddlXtaJTJtTVwYXMzDo-ho3CqZISDLRqo/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy82ZGFi/ZTNiNi0wYmFlLTQ4/MGUtYTcyOS0yZTA0/YzlmODJmNTEwNjBl/ZmE1ZTQyN2VjZTQz/YTFfSGFuZ2luZ19w/aWxsYXIuanBn.jpg')"
+             onkeydown="cardKeyHandler(event, this)">
+          <img src="https://www.mashahur.com/wp-content/uploads/2022/02/172526487_4248688381874432_4702205802784534661_n.jpg" alt="Anantapur (Lepakshi)" loading="lazy">
+          <div class="overlay" aria-hidden="true">
+            <h4 class="overlay-title">Anantapur (Lepakshi)</h4>
+            <p class="overlay-excerpt">Famed for Vijayanagara-era frescoes and the unique hanging pillar at Veerabhadra Temple.</p>
+            <div class="overlay-actions">
+              <button class="overlay-readmore" aria-label="Read more about Anantapur Lepakshi" onclick="openModal('Anantapur (Lepakshi)','Anantapur (Lepakshi) — expanded history','https://img.atlasobscura.com/7h3F37uW4SddlXtaJTJtTVwYXMzDo-ho3CqZISDLRqo/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy82ZGFi/ZTNiNi0wYmFlLTQ4/MGUtYTcyOS0yZTA0/YzlmODJmNTEwNjBl/ZmE1ZTQyN2VjZTQz/YTFfSGFuZ2luZ19w/aWxsYXIuanBn.jpg'); event.stopPropagation();">Read more</button>
+            </div>
+          </div>
+          <div class="card-title">Anantapur (Lepakshi)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIAL MOMENTS -->
+    <section class="section" id="moments" aria-labelledby="moments-title">
+      <h2 id="moments-title">Special Moments</h2>
+      <div class="carousel" role="list">
+        <img src="https://hoovufresh.com/cdn/shop/articles/Untitled_design_3_300x300.png?v=1678875625" alt="Ugadi festival" loading="lazy">
+        <img src="https://www.southtourism.in/assets/images/destination/andhra/festivals/makara-sankaranthi-festival.webp" alt="Sankranti" loading="lazy">
+        <img src="https://c8.alamy.com/comp/DE00WX/indian-people-worshiping-lord-ganesha-statue-ganesha-chaturthi-festival-DE00WX.jpg" alt="Festival" loading="lazy">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Flickr_-_dalbera_-_Danseuses_de_Kuchipudi_%28mus%C3%A9e_Guimet%29.jpg/250px-Flickr_-_dalbera_-_Danseuses_de_Kuchipudi_%28mus%C3%A9e_Guimet%29.jpg" alt="Kuchipudi dance" loading="lazy">
+        <img src="https://hindutone.com/wp-content/uploads/2025/10/diwali_2025_celebrations_in_telugu_states_a-1_11zon-1296x700.jpeg" alt="Festival" loading="lazy">
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" id="testimonials" aria-labelledby="testimonials-title">
+      <h2 id="testimonials-title">Traveler Stories</h2>
+      <div class="testimonial">“The sunrise at Vizag Beach was unforgettable!” – Priya</div>
+      <div class="testimonial">“Trekking in Araku Valley felt like paradise.” – Rahul</div>
+      <div class="testimonial">“Tirupati’s spiritual energy is unmatched.” – Sneha</div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="sr-only">Contact</h2>
+      <div>© 2026 Andhra Pradesh Tourism</div>
+      <div class="socials" aria-hidden="false">
+        <a href="#" aria-label="Follow on Facebook">Facebook</a>
+        <a href="#" aria-label="Follow on Instagram">Instagram</a>
+        <a href="#" aria-label="Follow on X">X</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="placeName">
+    <div class="modal-content" role="document" aria-describedby="placeInfo">
+      <button class="close" id="modalClose" aria-label="Close details">&times;</button>
+      <h3 id="placeName"></h3>
+      <p id="placeInfo"></p>
+      <img id="placeImg" alt="" />
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
